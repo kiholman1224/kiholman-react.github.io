@@ -11,15 +11,7 @@ import ContactPage from "./pages/ContactPage.jsx";
 import AccountPage from "./pages/AccountPage.jsx";
 import NotFoundPage from "./pages/NotFoundPage.jsx";
 
-// Route map
-//   /                              Home (log in / sign up, or welcome when signed in)
-//   /explore                       Step 1 of the two-step process: pick a category
-//   /explore/:categoryId           Step 2: pick a world in that category
-//   /explore/:categoryId/:worldId  Details for the chosen world
-//   /data                          Size, distance, gravity and temperature table
-//   /contact                       Contact Us form (saved to Firebase)
-//   /account                       Change password
-// Everything except Home requires a signed-in user.
+
 export default function App() {
   return (
     <Routes>
