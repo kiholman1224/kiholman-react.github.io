@@ -1,5 +1,3 @@
-/* Solar System Explorer — mobile-first styles (carried over from Project 5). */
-
 :root {
   --bg: #12152b;
   --surface: #1c2040;
@@ -88,7 +86,6 @@ button:focus-visible,
   outline-offset: 3px;
 }
 
-/* Headings and <main> get programmatic focus on page change; no ring needed. */
 [tabindex="-1"]:focus {
   outline: none;
 }
@@ -100,8 +97,6 @@ cite {
 img {
   max-width: 100%;
 }
-
-/* ---------- Skip link ---------- */
 
 .skip-link {
   position: absolute;
@@ -119,8 +114,6 @@ img {
   top: 1rem;
   color: var(--bg);
 }
-
-/* ---------- Header ---------- */
 
 .site-header {
   display: grid;
@@ -176,8 +169,6 @@ img {
   margin-top: 0;
 }
 
-/* ---------- Main layout ---------- */
-
 main {
   flex: 1;
   display: grid;
@@ -222,8 +213,6 @@ figcaption {
   border-radius: var(--radius);
   padding: 1.25rem;
 }
-
-/* ---------- Forms ---------- */
 
 .auth-grid,
 .account-grid {
@@ -316,8 +305,6 @@ button:disabled {
   background-color: var(--surface-raised);
 }
 
-/* ---------- Status messages (loading / success / error) ---------- */
-
 .status {
   display: flex;
   flex-wrap: wrap;
@@ -349,8 +336,6 @@ button:disabled {
   border-left-color: var(--sun);
 }
 
-/* ---------- Welcome panel ---------- */
-
 .welcome-panel {
   display: grid;
   gap: 0.5rem;
@@ -364,8 +349,6 @@ button:disabled {
 .next-steps li + li {
   margin-top: 0.4rem;
 }
-
-/* ---------- Two-step picker ---------- */
 
 .step-indicator {
   color: var(--muted);
@@ -451,7 +434,6 @@ button:disabled {
   text-decoration: none;
 }
 
-/* Stretch the link over the whole card so the entire card is clickable. */
 .card h3 a::after {
   content: "";
   position: absolute;
@@ -474,8 +456,6 @@ button:disabled {
   outline: none;
 }
 
-/* ---------- Breadcrumb ---------- */
-
 .breadcrumb ol {
   display: flex;
   flex-wrap: wrap;
@@ -496,8 +476,6 @@ button:disabled {
   color: var(--text);
   font-weight: 600;
 }
-
-/* ---------- World detail ---------- */
 
 .planet-intro,
 .detail-columns {
@@ -533,8 +511,6 @@ button:disabled {
 .page-links a:hover {
   background-color: var(--surface-raised);
 }
-
-/* ---------- Data tables ---------- */
 
 .table-wrap {
   overflow-x: auto;
@@ -579,8 +555,6 @@ tbody tr:nth-child(even) {
   background-color: var(--surface-raised);
 }
 
-/* ---------- Footer ---------- */
-
 .site-footer {
   background-color: var(--surface);
   border-top: 3px solid var(--sun);
@@ -592,8 +566,6 @@ tbody tr:nth-child(even) {
   margin: 0 0 0.5rem;
   max-width: none;
 }
-
-/* ---------- Wider screens ---------- */
 
 @media (min-width: 600px) {
   h1 {
